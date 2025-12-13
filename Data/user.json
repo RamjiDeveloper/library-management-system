@@ -1,0 +1,37 @@
+{
+    "user": [
+        {
+            "id": "1",
+            "name": "John",
+            "surname": "Doe",
+            "email": "user@gmail.com",
+            "issuebook": "1",
+            "issueDate": "01/02/1999",
+            "returnDate": "02/05/2000",
+            "subscriptionType": "Premium",
+            "subscriptionDate": "04/01/2022"
+        },
+            {
+            "id": "2",
+            "name": "John",
+            "surname": "Doe",
+            "email": "user@gmail.com",
+            "issuebook": "4",
+            "issueDate": "01/05/2020",
+            "returnDate": "02/07/2020",
+            "subscriptionType": "Basic",
+            "subscriptionDate": "04/01/2022"
+        },
+            {
+            "id": "3",
+            "name": "John",
+            "surname": "Doe",
+            "email": "user@gmail.com",
+            "issuebook": "3",
+            "issueDate": "01/02/2021",
+            "returnDate": "02/05/2021",
+            "subscriptionType": "Basic",
+            "subscriptionDate": "04/01/2022"
+        }
+    ]
+}
